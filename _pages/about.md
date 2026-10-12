@@ -176,6 +176,7 @@ redirect_from:
         <div class="edu__role">
           Ph.D. Student, Electrical and Computer Engineering <em>·</em>
           advised by <a href="https://people.eecs.berkeley.edu/~xdwang/" target="_blank" rel="noopener">Xudong Wang</a>
+          and <a href="https://cei.pratt.duke.edu/people/yiran-chen" target="_blank" rel="noopener">Yiran Chen</a>
         </div>
       </div>
       <div class="edu__date">2026.08 — Present</div>
