@@ -199,7 +199,7 @@ redirect_from:
       <div class="edu__logo"><img src="images/Berkeley.png" alt="UC Berkeley"></div>
       <div class="edu__body">
         <div class="edu__place"><a href="https://www.berkeley.edu/" target="_blank" rel="noopener">University of California, Berkeley</a></div>
-        <div class="edu__role">International Student</div>
+        <div class="edu__role">Visiting Student</div>
       </div>
       <div class="edu__date">2025.01 — 2025.06</div>
     </div>
