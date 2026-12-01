@@ -40,17 +40,18 @@
     </div>
   </div>
 
-  <div class="hero__art" aria-hidden="true">
-    <div class="a portrait" data-scroll-portrait>
-      <div class="portrait__track">
-        <img class="portrait__image portrait__image--primary" src="images/me_3.png" alt="">
-        <img class="portrait__image portrait__image--secondary" src="images/Winnie.jpeg" alt="">
-        <span class="portrait__wash"></span>
-      </div>
-    </div>
-    <div class="b"></div>
-    <div class="c"></div>
-    <div class="d"></div>
-    <div class="e"></div>
-  </div>
+  <button class="hero__art" type="button" data-portrait-toggle aria-label="Alternate portrait" aria-pressed="false">
+    <span class="a">
+      <img class="portrait__image portrait__image--primary" src="images/me_3.png" alt="">
+      <img class="portrait__image portrait__image--secondary" src="images/Winnie.jpeg" alt="">
+    </span>
+    <span class="b">
+      <span class="portrait__rays" aria-hidden="true" hidden>
+        <span></span><span></span><span></span>
+      </span>
+    </span>
+    <span class="c"></span>
+    <span class="d"></span>
+    <span class="e"></span>
+  </button>
 </section>

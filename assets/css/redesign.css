@@ -227,37 +227,30 @@ body.redesign .hero__meta .dot-yellow { background: var(--m-yellow); }
 
 /* Mondrian-style portrait composition: photo + accent blocks */
 body.redesign .hero__art {
-  position: relative;
+  appearance: none;
   aspect-ratio: 1 / 1;
   width: 100%;
   max-width: 360px;
   justify-self: end;
+  padding: 0;
   border: 2px solid var(--m-black);
+  border-radius: 0;
   background: #fff;
+  cursor: pointer;
   display: grid;
   grid-template-columns: 1.4fr 1fr;
   grid-template-rows: 1fr 1fr 1.2fr;
   overflow: hidden;
 }
+body.redesign .hero__art:focus-visible {
+  outline: 3px solid var(--m-blue);
+  outline-offset: 4px;
+}
 body.redesign .hero__art > * { border: 1px solid var(--m-black); }
 body.redesign .hero__art .a {
   grid-column: 1; grid-row: 1 / span 2;
   position: relative;
-  isolation: isolate;
-  background: #fff; padding: 0; overflow: hidden;
-  --portrait-primary-opacity: 1;
-  --portrait-secondary-opacity: 0;
-  --portrait-primary-scale: 1;
-  --portrait-secondary-scale: 1.055;
-  --portrait-primary-y: 0%;
-  --portrait-secondary-y: 5%;
-  --portrait-wash-opacity: 0;
-}
-body.redesign .portrait__track {
-  position: absolute;
-  inset: 0;
   overflow: hidden;
-  transition: transform var(--t-mid);
 }
 body.redesign .portrait__image {
   position: absolute;
@@ -267,38 +260,38 @@ body.redesign .portrait__image {
   object-fit: cover;
   object-position: center;
   display: block;
-  will-change: opacity, transform;
-  backface-visibility: hidden;
 }
-body.redesign .portrait__image--primary {
-  z-index: 1;
-  opacity: var(--portrait-primary-opacity);
-  transform: translate3d(0, var(--portrait-primary-y), 0) scale(var(--portrait-primary-scale));
+body.redesign .portrait__image--secondary { display: none; }
+body.redesign .hero__art[aria-pressed="true"] .portrait__image--primary { display: none; }
+body.redesign .hero__art[aria-pressed="true"] .portrait__image--secondary { display: block; }
+body.redesign .hero__art .b {
+  grid-column: 2; grid-row: 1;
+  position: relative;
+  background: var(--m-red);
 }
-body.redesign .portrait__image--secondary {
-  z-index: 2;
-  opacity: var(--portrait-secondary-opacity);
-  transform: translate3d(0, var(--portrait-secondary-y), 0) scale(var(--portrait-secondary-scale));
-}
-body.redesign .portrait__wash {
-  position: absolute;
-  inset: 0;
-  z-index: 3;
-  pointer-events: none;
-  opacity: var(--portrait-wash-opacity);
-  background:
-    linear-gradient(145deg, rgba(245,197,24,.20), transparent 44%),
-    linear-gradient(325deg, rgba(29,63,140,.16), transparent 48%);
-  mix-blend-mode: soft-light;
-  will-change: opacity;
-}
-body.redesign .hero__art:hover .portrait__track { transform: scale(1.025); }
-body.redesign .hero__art .b { grid-column: 2; grid-row: 1; background: var(--m-red); }
 body.redesign .hero__art .c { grid-column: 2; grid-row: 2; background: #fff; }
 body.redesign .hero__art .d { grid-column: 1; grid-row: 3; background: var(--m-yellow); }
 body.redesign .hero__art .e { grid-column: 2; grid-row: 3; background: var(--m-blue); }
-body.redesign .hero__art:hover .b { background: var(--m-blue); }
-body.redesign .hero__art:hover .e { background: var(--m-red); }
+body.redesign .hero__art[aria-pressed="true"] .b { background: var(--m-blue); }
+body.redesign .hero__art[aria-pressed="true"] .e { background: var(--m-red); }
+body.redesign .portrait__rays {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 32px;
+  height: 29px;
+  pointer-events: none;
+}
+body.redesign .portrait__rays > span {
+  position: absolute;
+  width: 11px;
+  height: 2px;
+  border-radius: 1px;
+  background: #fff;
+}
+body.redesign .portrait__rays > :nth-child(1) { top: 6px; left: 3px; transform: rotate(-69deg); }
+body.redesign .portrait__rays > :nth-child(2) { top: 12px; left: 12px; transform: rotate(-45deg); }
+body.redesign .portrait__rays > :nth-child(3) { top: 21px; left: 17px; transform: rotate(-21deg); }
 
 /* ---- Section frame -------------------------------------------- */
 body.redesign .section {
@@ -604,8 +597,5 @@ body.redesign .skip:focus {
   body.redesign .news li:hover::before { width: 0; }
   body.redesign .pub:hover::before { transform: scaleY(0); }
   body.redesign .pub:hover .pub__media img { transform: none; }
-  body.redesign .hero__art:hover .portrait__track { transform: none; }
-  body.redesign .hero__art:hover .b { background: var(--m-red); }
-  body.redesign .hero__art:hover .e { background: var(--m-blue); }
   body.redesign .edu__item:hover { background: transparent; }
 }
