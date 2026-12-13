@@ -14,8 +14,9 @@
 <!-- Academic icons (kept for parity with old template) -->
 <link rel="stylesheet" href="assets/css/academicons.css"/>
 
-<!-- Redesign stylesheet — loaded AFTER main.css so it wins the cascade -->
-<link rel="stylesheet" href="{{ '/assets/css/redesign.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+{% comment %}Keep the layout after main.css without requiring a separate stylesheet request.{% endcomment %}
+{% assign layout_css = site.pages | where: "path", "assets/css/redesign.css" | first %}
+<style>{{ layout_css.content }}</style>
 
 <!-- MathJax (kept) -->
 <script type="text/x-mathjax-config"> MathJax.Hub.Config({ TeX: { equationNumbers: { autoNumber: "all" } } }); </script>
