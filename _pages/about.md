@@ -86,7 +86,7 @@ redirect_from:
     <article class="pub">
       <a class="pub__media" href="https://wakalsprojectpage.github.io/covt-website/" target="_blank" rel="noopener" aria-label="CoVT project page">
         <span class="pub__badge is-eccv">ECCV 2026</span>
-        <img src="images/paper/CoVT_method.png" alt="CoVT method overview">
+        <img src="images/paper/CoVT_method.png?v=94d05d87b0" alt="CoVT method overview">
       </a>
       <div class="pub__body">
         <h3 class="pub__title">
@@ -205,7 +205,7 @@ redirect_from:
     </div>
 
     <div class="edu__item">
-      <div class="edu__logo"><img src="images/PKU.png" alt="Peking University"></div>
+      <div class="edu__logo"><img src="images/PKU.png?v=1dc2167a29" alt="Peking University"></div>
       <div class="edu__body">
         <div class="edu__place"><a href="https://english.pku.edu.cn/" target="_blank" rel="noopener">Peking University</a></div>
         <div class="edu__role">
