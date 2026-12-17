@@ -397,13 +397,13 @@ body.redesign .pub__media--contain img { object-fit: contain; }
 body.redesign .pub:hover .pub__media img { transform: scale(1.03); }
 
 body.redesign .pub__badge {
-  position: absolute; top: 8px; left: 8px;
+  position: absolute; top: 8px; left: 8px; z-index: 1;
   font-family: var(--font-mono); font-size: 10px;
   letter-spacing: .1em; text-transform: uppercase;
   padding: 4px 8px;
   background: var(--m-black); color: #fff;
 }
-body.redesign .pub__badge.is-preprint { background: var(--m-red); }
+body.redesign .pub__badge.is-iclr     { background: var(--m-red); }
 body.redesign .pub__badge.is-cvpr     { background: var(--m-blue); }
 body.redesign .pub__badge.is-eccv { background: var(--m-black); }
 
@@ -535,7 +535,7 @@ body.redesign .skip:focus {
 
 /* ---- Mobile --------------------------------------------------- */
 @media (max-width: 820px) {
-  body.redesign .nav__cta { display: none; }
+  body.redesign .nav__cta { flex-shrink: 0; padding: 4px 8px; gap: 4px; }
   body.redesign .nav__links { gap: 14px; }
   body.redesign .nav__links a { font-size: 13px; }
   body.redesign .hero {
@@ -556,21 +556,17 @@ body.redesign .skip:focus {
   body.redesign .hero__meta-row { grid-template-columns: 1fr; }
 }
 
+/* Keep the CV beside the name and give the section links a full row. */
+@media (max-width: 600px) {
+  body.redesign .nav__inner { flex-wrap: wrap; gap: 6px; padding: 8px var(--pad); }
+  body.redesign .nav__inner > nav { order: 1; width: 100%; }
+  body.redesign .nav__links { gap: 6px; justify-content: space-between; flex-wrap: wrap; }
+  body.redesign .brand__name { font-size: 14px; }
+}
+
 /* ---- Phone (≤ 520px) ---------------------------------------- */
 @media (max-width: 520px) {
   :root { --pad: 18px; }
-
-  /* Nav: let it horizontally scroll instead of overflowing the viewport */
-  body.redesign .nav__inner { gap: 12px; padding: 12px var(--pad); }
-  body.redesign .nav__inner > nav {
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
-  }
-  body.redesign .nav__inner > nav::-webkit-scrollbar { display: none; }
-  body.redesign .nav__links { gap: 16px; flex-wrap: nowrap; }
-  body.redesign .nav__links a { font-size: 13px; white-space: nowrap; }
-  body.redesign .brand__name { font-size: 14px; }
 
   /* Hero: tighter and let the chinese name sit naturally */
   body.redesign .hero { padding-top: 28px; padding-bottom: 28px; gap: 24px; }

@@ -15,6 +15,11 @@ redirect_from:
   </header>
   <ul class="news">
     <li>
+      <span class="news__date">2026 · 12</span>
+      <span class="news__text">Our paper <strong>OmniTaskonomy</strong> was accepted to <strong>ICLR&nbsp;2027</strong>.</span>
+      <span class="news__tag">Accepted</span>
+    </li>
+    <li>
       <span class="news__date">2026 · 6</span>
       <span class="news__text">Our <strong>CoVT</strong> is accepted by <strong>ECCV&nbsp;2026</strong> and selected for an <strong>Oral Presentation</strong>.</span>
       <span class="news__tag">Oral</span>
@@ -47,17 +52,17 @@ redirect_from:
 
     <article class="pub">
       <a class="pub__media pub__media--contain" href="https://omni-taskonomy.github.io/" target="_blank" rel="noopener" aria-label="OmniTaskonomy project page">
-        <span class="pub__badge is-preprint">arXiv 2026</span>
+        <span class="pub__badge is-iclr">ICLR 2027</span>
         <img src="images/paper/OmniTaskonomy.jpg" alt="OmniTaskonomy overview of transfer between visual generation and visual understanding tasks" width="1280" height="720" loading="lazy" decoding="async">
       </a>
       <div class="pub__body">
         <h3 class="pub__title">
           <a href="https://omni-taskonomy.github.io/" target="_blank" rel="noopener">
-            OmniTaskonomy: When Does Visual Generation Improve Visual Understanding
+            OmniTaskonomy: When Does Visual Generation Improve Visual Understanding?
           </a>
         </h3>
         <p class="pub__authors">Jiaxin Ge<sup>*</sup>, <strong>Yiming Qin<sup>*</sup></strong>, Ji Xie, Haozhe Jiang, Xiaochuang Han, Junyi Zhang, Andrew Dai, Yinfei Yang, Jitendra Malik, Ranjay Krishna, Sewon Min, Haiwen Feng<sup>†</sup>, Le Xue<sup>†</sup>, Baifeng Shi<sup>†</sup>, Trevor Darrell<sup>†</sup>, XuDong Wang<sup>†</sup></p>
-        <div class="pub__venue">Preprint</div>
+        <div class="pub__venue">ICLR 2027</div>
         <div class="pub__links">
           <a href="https://omni-taskonomy.github.io/" target="_blank" rel="noopener">Project</a>
           <a href="https://arxiv.org/abs/2609.38079" target="_blank" rel="noopener">arXiv</a>
