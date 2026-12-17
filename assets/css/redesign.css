@@ -62,10 +62,10 @@ body.redesign h1, body.redesign h2, body.redesign h3, body.redesign h4 { font-fa
   --line-strong: #0B0B0C;
 
   /* Mondrian accents — used sparingly */
-  --m-red:   #CC817C;
-  --m-blue:  #788FB1;
-  --m-yellow: #E2CC91;
-  --m-yellow-light: #F4E8BC;
+  --m-red:   #F3A7A3;
+  --m-blue:  #A6C6EC;
+  --m-yellow: #F8E3A6;
+  --m-yellow-light: #FFF2C2;
   --m-black: #0B0B0C;
   --m-white: #FFFFFF;
 
@@ -248,7 +248,7 @@ body.redesign .hero__art {
   overflow: hidden;
 }
 body.redesign .hero__art:focus-visible {
-  outline: 3px solid var(--m-blue);
+  outline: 3px solid var(--ink);
   outline-offset: 4px;
 }
 body.redesign .hero__art > * { border: 1px solid var(--m-black); }
@@ -423,6 +423,7 @@ body.redesign .pub__venue {
   font-family: var(--font-mono); font-size: 11px;
   color: var(--mute); letter-spacing: .06em; text-transform: uppercase;
 }
+body.redesign .pub__venue strong { font-weight: 700; color: var(--ink); }
 body.redesign .pub__links {
   display: flex; flex-wrap: wrap; gap: 6px;
   margin-top: 6px;
