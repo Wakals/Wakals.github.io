@@ -47,7 +47,7 @@ redirect_from:
 
     <article class="pub">
       <a class="pub__media pub__media--contain" href="https://omni-taskonomy.github.io/" target="_blank" rel="noopener" aria-label="OmniTaskonomy project page">
-        <span class="pub__badge is-iclr">ICLR 2027</span>
+        <span class="pub__badge">ICLR 2027</span>
         <img src="images/paper/OmniTaskonomy.jpg" alt="OmniTaskonomy overview of transfer between visual generation and visual understanding tasks" width="1280" height="720" loading="lazy" decoding="async">
       </a>
       <div class="pub__body">
@@ -85,7 +85,7 @@ redirect_from:
 
     <article class="pub">
       <a class="pub__media" href="https://wakalsprojectpage.github.io/covt-website/" target="_blank" rel="noopener" aria-label="CoVT project page">
-        <span class="pub__badge is-eccv">ECCV 2026</span>
+        <span class="pub__badge">ECCV 2026</span>
         <img src="images/paper/CoVT_method.png?v=94d05d87b0" alt="CoVT method overview">
       </a>
       <div class="pub__body">
@@ -107,7 +107,7 @@ redirect_from:
 
     <article class="pub">
       <a class="pub__media" href="https://hierarchical-chain-of-generation.github.io/" target="_blank" rel="noopener" aria-label="HCoG project page">
-        <span class="pub__badge is-cvpr">CVPR 2025</span>
+        <span class="pub__badge">CVPR 2025</span>
         <img src="images/paper/HCoG.png" alt="HCoG method overview">
       </a>
       <div class="pub__body">
@@ -128,7 +128,7 @@ redirect_from:
 
     <article class="pub">
       <a class="pub__media" href="https://sizhelee.github.io/publication/diffbgm.html" target="_blank" rel="noopener" aria-label="Diff-BGM project page">
-        <span class="pub__badge is-cvpr">CVPR 2024</span>
+        <span class="pub__badge">CVPR 2024</span>
         <img src="images/paper/Diff-BGM.png" alt="Diff-BGM method overview">
       </a>
       <div class="pub__body">
