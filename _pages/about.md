@@ -34,11 +34,6 @@ redirect_from:
       <span class="news__text">Our <strong>HCoG</strong> is accepted by <strong>CVPR&nbsp;2025</strong>.</span>
       <span class="news__tag">Accepted</span>
     </li>
-    <li>
-      <span class="news__date">2024 · 02</span>
-      <span class="news__text">Our <strong>Diff-BGM</strong> is accepted by <strong>CVPR&nbsp;2024</strong>.</span>
-      <span class="news__tag">Accepted</span>
-    </li>
   </ul>
 </section>
 
