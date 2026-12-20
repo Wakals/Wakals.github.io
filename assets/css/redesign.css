@@ -360,6 +360,29 @@ body.redesign .news__tag {
 }
 
 /* ---- Publications -------------------------------------------- */
+body.redesign #publications { scroll-margin-top: 76px; } /* Clear the sticky nav on direct links. */
+body.redesign .pub-filter {
+  display: flex; align-self: center;
+  border: 1px solid var(--ink);
+  background: var(--bg-elev);
+}
+body.redesign .pub-filter input {
+  position: absolute;
+  clip-path: inset(50%);
+}
+body.redesign .pub-filter label {
+  margin: 0; padding: 9px 13px;
+  font-family: var(--font-mono); font-size: 11px; line-height: 1.4;
+  letter-spacing: .04em; text-transform: uppercase; white-space: nowrap;
+  color: var(--ink);
+  transition: background var(--t-fast), color var(--t-fast);
+}
+body.redesign .pub-filter label:hover { background: var(--m-yellow-light); }
+body.redesign .pub-filter input:checked + label { background: var(--ink); color: var(--bg); }
+body.redesign .pub-filter input:focus-visible + label {
+  outline: 2px solid var(--ink); outline-offset: 3px;
+}
+body.redesign #publications:has(#pubs-selected:checked) .pub--extra { display: none; }
 body.redesign .pubs { display: grid; gap: 28px; }
 body.redesign .pub {
   display: grid;
@@ -404,6 +427,12 @@ body.redesign .pub__badge {
   padding: 4px 8px;
   background: var(--m-yellow-light); color: var(--ink);
 }
+body.redesign .pub__media.pub__media--video { aspect-ratio: auto; align-self: start; }
+body.redesign .pub__media--video .pub__badge {
+  position: static; display: block; width: fit-content;
+  margin: 8px 0 3px 8px;
+}
+body.redesign .pub__media video { display: block; width: 100%; height: auto; }
 
 body.redesign .pub__body { display: flex; flex-direction: column; gap: 8px; }
 body.redesign .pub__title {
@@ -543,6 +572,8 @@ body.redesign .skip:focus {
   }
   body.redesign .hero__art { max-width: 240px; justify-self: start; }
   body.redesign .section__head { grid-template-columns: 1fr; gap: 6px; }
+  body.redesign #publications .section__head { grid-template-columns: 1fr auto; }
+  body.redesign #publications .section__num { grid-column: 1 / -1; }
   body.redesign .news li { grid-template-columns: 90px 1fr; }
   body.redesign .news__tag { display: none; }
   body.redesign .pub { grid-template-columns: 1fr; }
@@ -582,6 +613,7 @@ body.redesign .skip:focus {
   body.redesign .news li { padding: 14px 0; }
   body.redesign .news__date { font-size: 11px; }
   body.redesign .news__text { font-size: 14px; }
+  body.redesign .pub-filter label { padding-inline: 9px; }
   body.redesign .pub { padding: 14px; gap: 16px; }
   body.redesign .pub__title { font-size: 16px; }
   body.redesign .edu__item { padding: 16px 0; gap: 14px; }

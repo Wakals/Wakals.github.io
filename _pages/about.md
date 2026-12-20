@@ -39,11 +39,17 @@ redirect_from:
 
 <section class="section" id="publications" aria-labelledby="pubs-title">
   <header class="section__head">
-    <div class="section__num">02 — Selected</div>
+    <div class="section__num">02 — Research</div>
     <h2 class="section__title" id="pubs-title">Publications</h2>
+    <div class="pub-filter" role="radiogroup" aria-label="Publications to show">
+      <input type="radio" name="publications" id="pubs-selected" value="selected" aria-controls="pub-list" checked>
+      <label for="pubs-selected">Selected</label>
+      <input type="radio" name="publications" id="pubs-all" value="all" aria-controls="pub-list">
+      <label for="pubs-all">Show All</label>
+    </div>
   </header>
 
-  <div class="pubs">
+  <div class="pubs" id="pub-list">
 
     <article class="pub">
       <a class="pub__media pub__media--contain" href="https://omni-taskonomy.github.io/" target="_blank" rel="noopener" aria-label="OmniTaskonomy project page">
@@ -63,6 +69,28 @@ redirect_from:
           <a href="https://arxiv.org/abs/2609.38079" target="_blank" rel="noopener">arXiv</a>
           <a href="https://github.com/para-lost/OmniTaskonomy/tree/main" target="_blank" rel="noopener">Code</a>
           <a href="https://huggingface.co/collections/Wakals/omnitaskonomy" target="_blank" rel="noopener" aria-label="OmniTaskonomy on Hugging Face">HF</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="pub pub--extra">
+      <a class="pub__media pub__media--video" href="https://david-bominwei.github.io/CoMT-Project-Page/" target="_blank" rel="noopener" aria-label="CoMT project page">
+        <span class="pub__badge">arXiv 2026</span>
+        <video src="videos/CoMT.mp4" poster="images/paper/CoMT.jpg" width="840" height="486" muted loop playsinline preload="none" aria-label="CoMT teaser showing interleaved textual and visual reasoning"></video>
+      </a>
+      <div class="pub__body">
+        <h3 class="pub__title">
+          <a href="https://david-bominwei.github.io/CoMT-Project-Page/" target="_blank" rel="noopener">
+            Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning
+          </a>
+        </h3>
+        <p class="pub__authors">Bomin Wei, Junwei Yu, <strong>Yiming Qin</strong>, Konstantinos Kallidromitis, Jiaxin Ge, Trevor Darrell, XuDong Wang</p>
+        <div class="pub__venue">arXiv 2026</div>
+        <div class="pub__links">
+          <a href="https://david-bominwei.github.io/CoMT-Project-Page/" target="_blank" rel="noopener">Project</a>
+          <a href="https://arxiv.org/abs/2612.04778" target="_blank" rel="noopener">arXiv</a>
+          <a href="https://github.com/David-BominWei/CoMT" target="_blank" rel="noopener">Code</a>
+          <a href="https://huggingface.co/collections/Deiweiwei/comt" target="_blank" rel="noopener" aria-label="CoMT on Hugging Face">HF</a>
         </div>
       </div>
     </article>
@@ -126,10 +154,10 @@ redirect_from:
       </div>
     </article>
 
-    <article class="pub">
+    <article class="pub pub--extra">
       <a class="pub__media" href="https://sizhelee.github.io/publication/diffbgm.html" target="_blank" rel="noopener" aria-label="Diff-BGM project page">
         <span class="pub__badge">CVPR 2024</span>
-        <img src="images/paper/Diff-BGM.png" alt="Diff-BGM method overview">
+        <img src="images/paper/Diff-BGM.png" alt="Diff-BGM method overview" loading="lazy" decoding="async">
       </a>
       <div class="pub__body">
         <h3 class="pub__title">

@@ -98,4 +98,18 @@
     }
     armed = false;
   });
+
+  /* ---- 6. Play publication teasers only while visible -------- */
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const teasers = new IntersectionObserver(entries => {
+      for (const { target, isIntersecting } of entries) {
+        if (isIntersecting) {
+          target.play().catch(() => {}); // Keep the poster if autoplay is blocked.
+        } else {
+          target.pause();
+        }
+      }
+    });
+    document.querySelectorAll('.pub__media video').forEach(video => teasers.observe(video));
+  }
 })();
