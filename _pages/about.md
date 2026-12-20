@@ -155,9 +155,9 @@ redirect_from:
     </article>
 
     <article class="pub pub--extra">
-      <a class="pub__media" href="https://sizhelee.github.io/publication/diffbgm.html" target="_blank" rel="noopener" aria-label="Diff-BGM project page">
+      <a class="pub__media pub__media--video" href="https://sizhelee.github.io/publication/diffbgm.html" target="_blank" rel="noopener" aria-label="Diff-BGM project page">
         <span class="pub__badge">CVPR 2024</span>
-        <img src="images/paper/Diff-BGM.png" alt="Diff-BGM method overview" loading="lazy" decoding="async">
+        <video src="videos/Diff-BGM.mp4" poster="images/paper/Diff-BGM.jpg" width="768" height="432" muted loop playsinline preload="none" aria-label="Diff-BGM demo with a waveform of the generated piano accompaniment"></video>
       </a>
       <div class="pub__body">
         <h3 class="pub__title">
@@ -171,6 +171,7 @@ redirect_from:
           <a href="https://sizhelee.github.io/publication/diffbgm.html" target="_blank" rel="noopener">Project</a>
           <a href="https://arxiv.org/abs/2405.11913" target="_blank" rel="noopener">arXiv</a>
           <a href="https://github.com/sizhelee/Diff-BGM" target="_blank" rel="noopener">Code</a>
+          <a href="videos/Diff-BGM.mp4" target="_blank" rel="noopener" aria-label="Listen to the Diff-BGM demo with sound">Listen</a>
         </div>
       </div>
     </article>
