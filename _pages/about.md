@@ -52,9 +52,9 @@ redirect_from:
   <div class="pubs" id="pub-list">
 
     <article class="pub">
-      <a class="pub__media pub__media--contain" href="https://omni-taskonomy.github.io/" target="_blank" rel="noopener" aria-label="OmniTaskonomy project page">
+      <a class="pub__media pub__media--video" href="https://omni-taskonomy.github.io/" target="_blank" rel="noopener" aria-label="OmniTaskonomy project page">
         <span class="pub__badge">ICLR 2027</span>
-        <img src="images/paper/OmniTaskonomy.jpg" alt="OmniTaskonomy overview of transfer between visual generation and visual understanding tasks" width="1280" height="720" loading="lazy" decoding="async">
+        <video src="videos/OmniTaskonomy.mp4" poster="images/paper/OmniTaskonomy.jpg" width="560" height="316" muted loop playsinline preload="none" aria-label="OmniTaskonomy overview of transfer between visual generation and visual understanding tasks"></video>
       </a>
       <div class="pub__body">
         <h3 class="pub__title">
