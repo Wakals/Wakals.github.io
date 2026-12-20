@@ -112,9 +112,9 @@ redirect_from:
     {% endcomment %}
 
     <article class="pub">
-      <a class="pub__media" href="https://wakalsprojectpage.github.io/covt-website/" target="_blank" rel="noopener" aria-label="CoVT project page">
+      <a class="pub__media pub__media--video" href="https://wakalsprojectpage.github.io/covt-website/" target="_blank" rel="noopener" aria-label="CoVT project page">
         <span class="pub__badge">ECCV 2026</span>
-        <img src="images/paper/CoVT_method.png?v=94d05d87b0" alt="CoVT method overview">
+        <video src="videos/CoVT.mp4" poster="images/paper/CoVT.jpg" width="768" height="432" muted loop playsinline preload="none" aria-label="CoVT counts four clouds using visual tokens for masks, depth and edges"></video>
       </a>
       <div class="pub__body">
         <h3 class="pub__title">
@@ -134,9 +134,9 @@ redirect_from:
     </article>
 
     <article class="pub">
-      <a class="pub__media" href="https://hierarchical-chain-of-generation.github.io/" target="_blank" rel="noopener" aria-label="HCoG project page">
+      <a class="pub__media pub__media--video" href="https://hierarchical-chain-of-generation.github.io/" target="_blank" rel="noopener" aria-label="HCoG project page">
         <span class="pub__badge">CVPR 2025</span>
-        <img src="images/paper/HCoG.png" alt="HCoG method overview">
+        <video src="videos/HCoG.mp4" poster="images/paper/HCoG.jpg" width="768" height="432" muted loop playsinline preload="none" aria-label="HCoG text-to-3D examples with synchronized color and surface normal views"></video>
       </a>
       <div class="pub__body">
         <h3 class="pub__title">
